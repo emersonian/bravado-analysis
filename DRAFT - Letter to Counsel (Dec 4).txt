@@ -1,0 +1,115 @@
+Subject: Bravado Spice LLC - overview, dates and questions
+
+[Name],
+
+Thank you for taking this on. Every figure is from the company's own records. Please correct any law I have wrong.
+
+
+DATES THAT MATTER
+
+- January 18, 2027. Last day, as I count it, to correct my personal loan (item 1).
+- Late January 2027. Two things fall together. The manager's oldest unpaid salary, from January 2023, reaches four years. And the 2026 W-2s and year-end payroll return are due, which fixes how his 2026 cash is reported.
+- November 25, 2026 has passed. I understood it to be the last safe day for a negligent-misrepresentation claim on my second investment agreement. Nothing was sent or filed. Is that claim gone, and does it matter beside the contract, fraud and Securities Act periods?
+
+
+FIRST STEPS I WOULD LIKE
+
+1. My loan. In April 2026 I agreed by text to advance 7,500 USDC against "a 8500 return in a month." Nothing has been repaid. I understand the $1,000 is over the Texas limit and that a written correction within 60 days of discovery cures it (Finance Code 305.103). I first raised the question on November 19. A draft notice is attached for your review. It should go out before anything else mentions the loan.
+
+2. One letter to the manager, for Comatri alone, covering:
+   (a) Records: the current ledger, the support for the salary entries, the payroll register by employee, his W-2s, the quarterly payroll returns, the tax CPA's written position on how his draws are treated, and the SBA loan file. A deadline, so that silence counts as a refusal. Nothing about my loan.
+   (b) Preservation: the current ledgers kept as they are, with a list of every change.
+   (c) No netting: his written confirmation that no netting or reclassification of his balance will be booked. The former CFO has confirmed this by email, but says the manager is responsible for the books.
+   (d) Notice: written notice to Comatri before any sale of substantially all assets or any insolvency filing.
+   Please word it so that nothing amounts to a signed acknowledgment of his accrued salary.
+
+3. What I have shared. I will send a list of what I shared, with whom, and the corrections I think are needed. Two pages are published by link, and a co-investor handed one summary to the manager. One page states my loan as $8,500. What should come down?
+
+
+WHO IS INVOLVED
+
+- Bravado Spice LLC: a Houston LLC. Its warehouse, inventory and two workers are in Houston.
+- Jer Tallerine: founder, sole manager, about 65%. He now lives in New York City.
+- Comatri, Inc.: my Delaware C corporation, about 9.35%. It paid $15,010 in July 2024 and $35,000 in December 2024.
+- Hugh and Christy Nguyen: about 18.7%, and owed $88,767 on a note unpaid since September 2025. They may not act with me.
+- Mark Clark: about 4.7%, former fractional CFO, owed about $25,000. He prepares the financial statements but says the manager is responsible for them.
+
+
+THE STORY IN SHORT
+
+- Since December 2023 the company took in about $700,000 of new loans and investment (my tally), including $351,200 of SBA disaster loans.
+- About $255,000 of that period's cash, a little over a third, went to or for the manager. Almost none went through payroll.
+- That cash has five labels. The books record it as money he owes. The 2025 tax return calls it loans to shareholders. His July 2026 investor update says he was "skipping my own paychecks." The former CFO has called it "effectively his compensation" and "draws that i would prefer to have been run through payroll."
+- The books also carry $177,063 of unpaid salary owed to him. It was entered after the fact, at his old payroll rate of $75,000 a year, with no agreement, no member approval and no payroll tax. The rate did not change while receipts fell from $1.87 million in 2023 to $475,000 in 2025.
+- Payroll records show tax only on the ordinary payroll. Nothing shows tax on his accrued salary or on $35,644 of 2024 transfers that were booked as paying it.
+- The latest draft shows $1,963 of cash, about $933,000 of liabilities and negative equity of about $604,000. Sales are running at about $325,000 a year at a 53% margin, which is close to break-even before any pay for a manager.
+- Since April 2026 the warehouse rent has been paid in part only, and the two workers have been paid as contractors, not through payroll.
+- When Comatri invested, I believed Bravado was taxed as a C corporation. It was an S corporation, which cannot have a corporate owner. Comatri has never received a K-1.
+
+
+THE LAST THREE WEEKS
+
+- November 18: the Nguyens met the manager and the former CFO. I was not invited.
+- November 19: I wrote to all members with questions and dates. The former CFO replied that the manager's balance and his accrued wages "should be netted" and that 2026 pay will be added. I objected in writing for Comatri.
+- November 21: the former CFO wrote that the balances are kept separate for the payroll reason and that the process "has been discussed with the tax CPA." I asked him to confirm that no netting or reclassification will be booked. He replied: "You are correct."
+- The manager was copied on every email and has not replied to any of them.
+- I asked for ledger access, bank balances, the unpaid-bills list and a cash forecast by November 25, and for his repayment proposals by December 4. Nothing has arrived.
+
+
+WEAK POINTS
+
+- I had QuickBooks access from January 27, 2025 and raised nothing for 22 months.
+- An October 2024 email disclosed a negative bank balance, a need for $100,000 and a pending SBA loan.
+- "No outstanding assessments or other liabilities" in my agreements can be read as tax only.
+- I have no written consent of the other members to Comatri's admission.
+- His salary for the period roughly equals what he took. The argument is how it was paid and approved, not only how much.
+- I let November 25 pass.
+
+
+WHAT I WANT
+
+Either a change of manager, or the brand in a clean company with the debts left behind. I am open to a cooperative deal: my company could take on the warehouse and share the two workers, in exchange for a license with an option to buy, a right of first refusal, and a cap on his draws. Getting back my $50,010 and my loan may be the realistic aim. My exposure is about $58,000, so cost matters.
+
+
+QUESTIONS
+
+Salary and what he owes
+4. Must he prove the salary was fair? Can his own 65% approve it? Does living in New York while the business is in Houston bear on it?
+5. I understand each unpaid paycheck is a debt with a four-year limit. Is that right, and does the same clock run on what he owes the company? Could the revised statements, a document he signs for the company, or anything I sign revive his older salary?
+6. If management does net or relabel the draws, who funds the payroll tax? Is a netting an insider preference under Business & Commerce Code 24.006(b), or does the SBA's lien or his right of setoff take it outside that section?
+7. No member vote approved any distribution. Are the 2026 distributions to him (about $18,500) recoverable?
+
+Court steps
+8. Can Comatri sue for the company, and would any recovery or fees reach Comatri?
+9. If he will not confirm the no-netting point, should we seek an injunction? I have read Mundy v. Savell.
+10. Would a pre-suit deposition under Rule 202 be a cheaper first look? Does his living in New York change where it is filed or how he is made to appear? Would the outside bookkeepers or the tax preparer be a better first witness?
+
+Comatri's investment
+11. Is Comatri's interest a security under the Texas Securities Act? Was the sale exempt from registration? Is the manager personally liable?
+12. How much do the October 2024 email and my silence hurt? Does it matter that I believed Bravado was a C corporation?
+13. Would rescission cost Comatri its standing? Is it better as leverage or as a suit?
+
+Getting the brand
+14. Please run lien searches and get the SBA loan documents. Who owns the trademark registration and the recipes, the company or the manager?
+15. Which of these is workable, at a fair price and with the SBA's consent, and which can be signed before that consent arrives?
+   (a) a purchase of the assets;
+   (b) a license of the brand and recipes with an option to buy. My starting numbers are 5% of net sales, a $20,000 yearly minimum, and about $90,000 for the option;
+   (c) a right of first refusal;
+   (d) a management agreement under which my company runs the brand for a fee.
+16. If my company shares the warehouse and workers with Bravado, how do I avoid being treated as its successor? Should a new entity do it instead of Comatri?
+17. If the company ends up in bankruptcy or receivership, how would I be told, and can the manager bid for the assets while he owes the company money?
+
+Tax and scope
+18. Comatri will sign nothing that changes who holds the interest or the 2024 dates. What else should I refuse? Please refer me to a tax practitioner for a fixed-scope review.
+19. Please confirm you represent Comatri and me, not the co-investors.
+20. Please give me a staged plan with a fee cap.
+
+One further matter I would prefer to raise with you in person, separately from everything above and not as part of any negotiation.
+
+
+DOCUMENTS I CAN SEND
+
+The investment and operating agreements, the tax returns, the investor updates, both ledgers and the audit logs, the emails since November 18, the loan texts, the draft loan notice, a source appendix, a memo on each question above, and the list of corrections.
+
+Blake Benthall
+Comatri, Inc.

@@ -126,3 +126,10 @@ What it establishes: the person preparing the statements has confirmed in writin
 ## Manager's residence (stated by Blake, Dec 4, 2026)
 
 Blake states that Jer is living in New York City. Not independently documented in this file beyond ledger lines: the Finaloop ledger for 2026 includes New York transit fares and travel charges. The company's warehouse, inventory and the two workers are in Houston.
+
+## Status as of Dec 4, 2026 (stated by Blake)
+
+- No version of the letter to counsel has been sent yet.
+- Nothing was sent or filed before November 25, 2026 (the date identified for the negligent-misrepresentation theory on the second agreement).
+- Nothing has been received from Jer or Mark since November 21: no Finaloop access or export, no bank balances, bills list or forecast (requested by Nov 25), no repayment proposals (requested by Dec 4).
+- The loan correction notice has not been sent. Sixty days from November 19 is January 18, 2027.
