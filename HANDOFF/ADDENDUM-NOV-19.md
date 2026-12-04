@@ -122,3 +122,7 @@ Not stated: whether a note, interest or repayment schedule exists for the balanc
 - **Mark Clark, 11:27 AM:** "You are correct."
 
 What it establishes: the person preparing the statements has confirmed in writing that the two balances stay separate and no netting or reclassification will be booked. What it does not: he is not the manager (his Nov 19 email says "Jer is responsible"); the request for the tax CPA's position was not answered; the 2026 compensation accrual, the rate and the repayment of the balance are not addressed. The screenshot does not show who else was on the thread; Blake states (Nov 21) that Jer was copied on all of these emails. No reply from Jer is in the file.
+
+## Manager's residence (stated by Blake, Dec 4, 2026)
+
+Blake states that Jer is living in New York City. Not independently documented in this file beyond ledger lines: the Finaloop ledger for 2026 includes New York transit fares and travel charges. The company's warehouse, inventory and the two workers are in Houston.
