@@ -8,7 +8,7 @@ The position has changed and is now urgent.
 
 WHAT HAPPENED
 
-- On December 12 the manager told two co-investors, Hugh and Christy Nguyen, that he intends to shut Bravado Spice down at the end of this year. [He has not told Comatri directly.]
+- On December 12 the manager told two co-investors, Hugh and Christy Nguyen, that he intends to shut Bravado Spice down at the end of this year. He has not told Comatri. I learned of it today from the Nguyens' email.
 - Today the Nguyens sent him a formal request for the closure plan, financials, the SBA loan documents, a list of assets, and proof of who owns the recipes and trademark. They asked for a reply by December 23 and a members' meeting before any assets are disposed of. They also said they are open to "alternative arrangements" for their $88,767 note once they know what assets can be transferred.
 - The manager has not replied to any of my emails since November 19.
 
@@ -20,13 +20,28 @@ WHY IT MATTERS TO ME
 
 WHAT I NEED FROM YOU THIS WEEK
 
-1. Can Comatri ask a court to supervise the winding up under Business Organizations Code 11.054, or seek a receiver under 11.404, and can an order be in place before assets move? What would it cost?
-2. Does a voluntary winding up need a member vote? Section 101.552 says a majority vote of all the members; the Operating Agreement speaks of a majority of capital interests, which he holds. No vote has been held that I know of.
-3. Will you send a letter for Comatri now asking for the records, preservation, notice before any transfer of assets or insolvency filing, and his confirmation that nothing will be paid to him or netted during the winding up? A draft email from me is attached if a lawyer's letter cannot go in time.
-4. How should I put forward an offer for the brand and operating assets, given the SBA's lien? Should I say now that I am a buyer?
-5. My personal loan: the correction notice is attached and has not gone out. I count January 18, 2027 as the last day. Does the closure change who it goes to?
-6. Tax: does a 2026 closure fix the year of Comatri's loss on its $50,010? I understand Comatri should not retitle its interest. Please refer me to a tax practitioner.
-7. Please confirm you represent Comatri and me only, and give me a fee cap for the next two weeks.
+1. Stopping assets moving. Can Comatri ask a court to supervise the winding up under Business Organizations Code 11.054, or seek a receiver under 11.404, and can an order be in place before assets move? What would it cost?
+
+2. The vote. Operating Agreement 1.4(a) says the company dissolves when members whose "capital interest" exceeds 50 percent "vote for dissolution." No vote has been held that I know of.
+   (a) Does he have to hold a vote and give the members notice of it?
+   (b) Is "capital interest" his 65% of shares, or capital paid in? On the draft balance sheet his capital is under half the total.
+   (c) Section 101.356(c) requires a majority of all members for an action that makes it impossible to carry on the ordinary business. Does that apply to shutting down or selling everything, or does Operating Agreement 4.3(a) override it?
+
+3. A letter this week. Will you send one for Comatri asking for the records, preservation, notice before any transfer of assets or insolvency filing, and his confirmation that nothing will be paid to him or netted during the winding up? A draft email from me is attached if a lawyer's letter cannot go in time.
+
+4. What he owes. In a winding up, must he pay in the balance he owes so that creditors are paid, or can he set his recorded salary against it? His oldest salary reaches four years in late January.
+
+5. The assets. Who owns the trademark and recipes? Can he sell them to himself or a new company of his own, and what stops a sale below fair value? How should I put forward an offer given the SBA's lien, and should I say now that I am a buyer?
+
+6. The Nguyens. They have asked about taking assets against their $88,767 note. Can an unsecured lender do that ahead of the SBA and the other creditors? May I work with them on a joint offer, and what is safe to share with them?
+
+7. My personal loan. The correction notice is attached and has not gone out. I count January 18, 2027 as the last day. Does the closure change who it goes to? As a lender, am I a "known claimant" entitled to written notice of the winding up?
+
+8. Comatri's own claims. Once the company is empty, is the manager personally the only realistic target for the 2024 investment claims, and is that worth pursuing?
+
+9. Tax. Does a 2026 closure fix the year of Comatri's loss on its $50,010? I understand Comatri should not retitle its interest or sign anything about the 2024 dates. Please refer me to a tax practitioner.
+
+10. Please confirm you represent Comatri and me only, and give me a fee cap for the next two weeks.
 
 One further matter I would prefer to raise with you in person, separately from everything above and not as part of any negotiation.
 
