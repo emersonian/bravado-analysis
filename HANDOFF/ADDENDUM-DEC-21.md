@@ -35,3 +35,14 @@ Also: a request to preserve records; a request for a members' meeting before ter
 - Who owns the trademark registration and the recipes.
 - Whether the letter to counsel and the loan correction notice have gone out since December 4 (as of that date, neither had). Sixty days from November 19 is January 18, 2027.
 - Note: the ledger CSV working files from earlier sessions were on a temporary disk that has since been replaced. The source ledgers are in `Financials/`; the flat extracts would need rebuilding with the scripts in `HANDOFF/process/scripts/` before any new ledger analysis.
+
+## "Investor meetings" email thread (screenshot supplied by Blake, Dec 21, 2026)
+
+All from blake@comatri.com to Jeremiah Tallerine, copied to Mark Clark and Hugh Nguyen, except Jer's reply.
+
+- **Nov 17, 2026, Blake:** "Hi Jer - are there any upcoming Bravado shareholder/investor meetings? Also, it seems that Comatri's access to Bravado's financials was revoked, please restore it promptly."
+- **Nov 17, 2026, Jer (reply, shown collapsed; text cut off in the screenshot):** "Blake, The Nguyens and I are meeting to review financials. I will reach out to you directly to share th…"
+- **Nov 19, 2026, Blake:** "Thank you. Please also add Comatri to Gusto and any other payroll systems with read access."
+- **Dec 17, 2026, Blake:** "Hi Jer - following up, can you add us real quick? Thanks."
+
+Corrections to earlier notes: the first written request to restore access was November 17, not November 19; and Jer did reply once in writing, on November 17. The full text of that reply should be saved to the file. As of December 21, access has not been restored.
