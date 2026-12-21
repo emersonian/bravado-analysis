@@ -46,3 +46,9 @@ All from blake@comatri.com to Jeremiah Tallerine, copied to Mark Clark and Hugh 
 - **Dec 17, 2026, Blake:** "Hi Jer - following up, can you add us real quick? Thanks."
 
 Corrections to earlier notes: the first written request to restore access was November 17, not November 19; and Jer did reply once in writing, on November 17. The full text of that reply should be saved to the file. As of December 21, access has not been restored.
+
+## Sent, December 21, 2026 (as reported by Blake)
+
+Blake reports that "both emails were sent with minor revisions." Taken to mean the Comatri email to Jer on the proposed closure (which included the personal loan correction as a separate section) and the urgent note to counsel. To confirm: which two, who was copied on the email to Jer, and the final text of each. The versions in this repository are the drafts, not the sent text.
+
+Still open after sending: the signed loan correction has not, as far as recorded, been delivered by a method listed in Finance Code 305.103(c) (personal delivery, fax or United States mail). Sixty days from November 19 is January 18, 2027.
