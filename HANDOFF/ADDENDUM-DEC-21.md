@@ -52,3 +52,12 @@ Corrections to earlier notes: the first written request to restore access was No
 Blake reports that "both emails were sent with minor revisions." Taken to mean the Comatri email to Jer on the proposed closure (which included the personal loan correction as a separate section) and the urgent note to counsel. To confirm: which two, who was copied on the email to Jer, and the final text of each. The versions in this repository are the drafts, not the sent text.
 
 Still open after sending: the signed loan correction has not, as far as recorded, been delivered by a method listed in Finance Code 305.103(c) (personal delivery, fax or United States mail). Sixty days from November 19 is January 18, 2027.
+
+## Full text of the "Investor meetings" thread (pasted by Blake, Dec 23, 2026)
+
+- **Blake, Tue Nov 17, 2026 (shown as 6:03 PM):** "Hi Jer - are there any upcoming Bravado shareholder/investor meetings? Also, it seems that Comatri's access to Bravado's financials was revoked, please restore it promptly. Thanks -"
+- **Jer, Tue Nov 17, 2026 (shown as 5:37 PM):** "Blake, The Nguyens and I are meeting to review financials. I will reach out to you directly to share the report also I will look into your access and restore it. If you have questions or thoughts after reviewing please call me. Best Jeremiah T."
+- **Blake, Thu Nov 19, 2026, 3:41 PM:** "Thank you. Please also add Comatri to Gusto and any other payroll systems with read access. Thanks -"
+- **Blake, Thu Dec 17, 2026, 2:55 PM:** "Hi Jer - following up, can you add us real quick? Thanks."
+
+What the document states: on November 17 the manager wrote that he would share the report with Blake directly and would "look into your access and restore it." As of December 23 neither has happened, per Blake.
