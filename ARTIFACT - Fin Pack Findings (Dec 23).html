@@ -1,0 +1,356 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Fin Pack findings</title>
+<meta name="claude:search" content="A short report on a set of company financial statements received on December 23, 2026. It shows the key balance sheet figures, compares them with earlier figures, lists what was not provided, and ends with open questions. Laid out as a single page with a notice at the top, summary tiles and tables. Also called a financial pack review or preliminary analysis.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Sans+Condensed:wght@500;600&display=swap">
+<style>
+/* Layout: one reading column, notice first, four summary tiles, then tables and short findings. */
+:root {
+  --paper: #f5f7f6;
+  --surface: #ffffff;
+  --ink: #1b2422;
+  --muted: #5b6763;
+  --rule: #d3dad6;
+  --accent: #0e5f5c;
+  --bar-a: #0e5f5c;
+  --bar-b: #a8571c;
+  --notice-bg: #fff3d1;
+  --notice-ink: #5f4300;
+  --notice-rule: #e0bd5a;
+  --font-display: "IBM Plex Sans Condensed", "Arial Narrow", Arial, sans-serif;
+  --font-body: "IBM Plex Sans", "Segoe UI", Helvetica, Arial, sans-serif;
+  color-scheme: light;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --paper: #111615;
+    --surface: #18201e;
+    --ink: #e5ebe8;
+    --muted: #9aa8a2;
+    --rule: #2b3532;
+    --accent: #63c7c1;
+    --bar-a: #4fb3ad;
+    --bar-b: #d9904f;
+    --notice-bg: #33280a;
+    --notice-ink: #ffdc8f;
+    --notice-rule: #7a611c;
+    color-scheme: dark;
+  }
+}
+:root[data-theme="dark"] {
+  --paper: #111615;
+  --surface: #18201e;
+  --ink: #e5ebe8;
+  --muted: #9aa8a2;
+  --rule: #2b3532;
+  --accent: #63c7c1;
+  --bar-a: #4fb3ad;
+  --bar-b: #d9904f;
+  --notice-bg: #33280a;
+  --notice-ink: #ffdc8f;
+  --notice-rule: #7a611c;
+  color-scheme: dark;
+}
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body {
+  margin: 0;
+  background: var(--paper);
+  color: var(--ink);
+  font-family: var(--font-body);
+  font-size: 16px;
+  line-height: 1.55;
+}
+.page {
+  max-width: 820px;
+  margin: 0 auto;
+  padding: 20px 16px 56px;
+  display: flex;
+  flex-direction: column;
+  gap: 28px;
+}
+.notice {
+  background: var(--notice-bg);
+  color: var(--notice-ink);
+  border: 1px solid var(--notice-rule);
+  border-radius: 6px;
+  padding: 14px 16px;
+}
+.notice strong {
+  display: block;
+  font-family: var(--font-display);
+  font-weight: 600;
+  font-size: 18px;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+.notice p { margin: 6px 0 0; font-size: 14.5px; }
+header h1 {
+  font-family: var(--font-display);
+  font-weight: 600;
+  font-size: 32px;
+  line-height: 1.15;
+  margin: 0;
+  text-wrap: balance;
+}
+header p { margin: 8px 0 0; color: var(--muted); max-width: 65ch; }
+h2 {
+  font-family: var(--font-display);
+  font-weight: 600;
+  font-size: 22px;
+  line-height: 1.2;
+  margin: 0 0 10px;
+  text-wrap: balance;
+}
+section > p { margin: 0 0 10px; max-width: 68ch; }
+.tiles {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 12px;
+}
+.tile {
+  background: var(--surface);
+  border: 1px solid var(--rule);
+  border-radius: 6px;
+  padding: 12px 14px;
+}
+.tile .v {
+  font-family: var(--font-display);
+  font-weight: 600;
+  font-size: 26px;
+  font-variant-numeric: tabular-nums;
+  line-height: 1.1;
+}
+.tile .l { color: var(--muted); font-size: 13.5px; margin-top: 4px; }
+.two {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+}
+.card {
+  background: var(--surface);
+  border: 1px solid var(--rule);
+  border-radius: 6px;
+  padding: 14px 16px;
+}
+.card h3 {
+  font-family: var(--font-display);
+  font-weight: 600;
+  font-size: 16px;
+  letter-spacing: 0.03em;
+  text-transform: uppercase;
+  color: var(--muted);
+  margin: 0 0 8px;
+}
+ul { margin: 0; padding-left: 18px; }
+li { margin: 0 0 6px; }
+li:last-child { margin-bottom: 0; }
+.scroll { overflow-x: auto; }
+table {
+  width: 100%;
+  border-collapse: collapse;
+  font-variant-numeric: tabular-nums;
+  background: var(--surface);
+  border: 1px solid var(--rule);
+  border-radius: 6px;
+}
+th, td {
+  text-align: left;
+  padding: 9px 12px;
+  border-bottom: 1px solid var(--rule);
+  vertical-align: top;
+}
+tr:last-child td { border-bottom: 0; }
+th {
+  font-weight: 600;
+  font-size: 13.5px;
+  color: var(--muted);
+  white-space: nowrap;
+}
+td.n, th.n { text-align: right; white-space: nowrap; }
+tr.total td { font-weight: 600; }
+.bars { display: flex; flex-direction: column; gap: 12px; margin: 4px 0 14px; }
+.bar-row { display: flex; flex-direction: column; gap: 4px; }
+.bar-label { display: flex; justify-content: space-between; gap: 12px; font-size: 14.5px; }
+.bar-label span:last-child { font-variant-numeric: tabular-nums; font-weight: 600; white-space: nowrap; }
+.track { background: var(--rule); border-radius: 4px; height: 14px; }
+.fill { height: 14px; border-radius: 4px; }
+.fill.a { background: var(--bar-a); width: 87.5%; }
+.fill.b { background: var(--bar-b); width: 100%; }
+.findings { display: flex; flex-direction: column; gap: 14px; }
+.finding h3 { font-size: 16.5px; font-weight: 600; margin: 0 0 3px; }
+.finding p { margin: 0; max-width: 68ch; }
+.small { color: var(--muted); font-size: 14px; }
+footer { border-top: 1px solid var(--rule); padding-top: 14px; color: var(--muted); font-size: 14px; }
+footer p { margin: 0 0 6px; max-width: 70ch; }
+@media (max-width: 640px) {
+  .tiles { grid-template-columns: 1fr 1fr; }
+  .two { grid-template-columns: 1fr; }
+  header h1 { font-size: 27px; }
+}
+</style>
+</head>
+<body>
+<main class="page">
+
+  <div class="notice" role="note">
+    <strong>AI-generated preliminary analysis</strong>
+    <p>Prepared on December 23, 2026 from eight financial statements received that day. It has not been reviewed by an accountant or an attorney. It reports what the statements show and draws no conclusion about anyone's conduct. Check every figure against the source documents before relying on it.</p>
+  </div>
+
+  <header>
+    <h1>What the December 23 financial pack shows</h1>
+    <p>Bravado Spice LLC. Statements sent by the manager to the members on December 23, 2026, in reply to the Nguyens' request of December 21. Prepared for Comatri, Inc., a member of the company.</p>
+  </header>
+
+  <section class="tiles" aria-label="Key figures as of December 23, 2026">
+    <div class="tile"><div class="v">$1,018,165</div><div class="l">Total liabilities</div></div>
+    <div class="tile"><div class="v">−$696,644</div><div class="l">Equity</div></div>
+    <div class="tile"><div class="v">$7,366</div><div class="l">Cash and equivalents</div></div>
+    <div class="tile"><div class="v">−$149,555</div><div class="l">Net loss, 2026 to date</div></div>
+  </section>
+
+  <section class="two">
+    <div class="card">
+      <h3>What was sent</h3>
+      <ul>
+        <li>Balance sheet and income statement for 2023, 2024 and 2025, run from QuickBooks on December 23, 2026.</li>
+        <li>Balance sheet as of December 23, 2026 and income statement for January 1 to December 23, 2026, generated by Finaloop.</li>
+        <li>The 2023 to 2025 statements match the QuickBooks figures Comatri, Inc. already held.</li>
+      </ul>
+    </div>
+    <div class="card">
+      <h3>What was not sent</h3>
+      <ul>
+        <li>A closure plan, a closure date, or any member vote or consent.</li>
+        <li>Bank statements.</li>
+        <li>The SBA loan documents and correspondence.</li>
+        <li>A reconciliation of the Nguyen note.</li>
+        <li>Who owns the recipes and the trademark.</li>
+        <li>A reconciliation of member and related-party balances.</li>
+        <li>Ledger and payroll-system access for Comatri.</li>
+      </ul>
+    </div>
+  </section>
+
+  <section>
+    <h2>The manager's two balances</h2>
+    <p>The books carry what the manager owes the company and what the company records as owed to him as two separate balances. They have not been netted.</p>
+    <div class="bars" aria-label="Manager balances as of December 23, 2026">
+      <div class="bar-row">
+        <div class="bar-label"><span>Owed to the company by the manager</span><span>$222,860</span></div>
+        <div class="track"><div class="fill a"></div></div>
+      </div>
+      <div class="bar-row">
+        <div class="bar-label"><span>Recorded as owed to the manager (payroll payable)</span><span>$254,830</span></div>
+        <div class="track"><div class="fill b"></div></div>
+      </div>
+    </div>
+    <div class="scroll">
+      <table>
+        <thead>
+          <tr><th></th><th class="n">Dec 23, 2026</th><th class="n">Earlier figure</th><th>Earlier source</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>Owed to the company by the manager</td><td class="n">$222,860</td><td class="n">$208,100</td><td>Sept 30 draft</td></tr>
+          <tr><td>Recorded as owed to the manager</td><td class="n">$254,830</td><td class="n">$177,063</td><td>Sept 30 draft</td></tr>
+          <tr class="total"><td>Difference</td><td class="n">Company owes him $31,970</td><td class="n">He owes $31,037</td><td></td></tr>
+          <tr><td>Distributions to the manager in 2026</td><td class="n">$37,024</td><td class="n">$21,752</td><td>July 23 export</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <section>
+    <h2>Findings</h2>
+    <div class="findings">
+      <div class="finding">
+        <h3>2026 officer compensation of $77,917 has been recorded</h3>
+        <p>Payroll payable rose from $176,914 at the end of 2025 to $254,830, an increase equal to the officer compensation line. The amount is more than a full year at the earlier $75,000 rate. Comatri objected in writing on November 19 to any accrual of 2026 compensation before the members had seen its basis.</p>
+      </div>
+      <div class="finding">
+        <h3>The difference between the two balances has reversed</h3>
+        <p>On the September 30 draft the manager owed the company $31,037 more than was recorded as owed to him. On the December 23 statements the recorded amount owed to him is $31,970 higher than what he owes.</p>
+      </div>
+      <div class="finding">
+        <h3>Distributions to the manager total $37,024 for 2026</h3>
+        <p>The July 23 export showed $21,752 in the same account. No other member shows a distribution.</p>
+      </div>
+      <div class="finding">
+        <h3>Liabilities exceed assets by $696,644</h3>
+        <p>Total assets are $321,521. Of that, $279,229 is owed by the manager and a former member. Cash, platform receivables and inventory together are about $36,000.</p>
+      </div>
+      <div class="finding">
+        <h3>The family loan is carried at $79,440</h3>
+        <p>QuickBooks carried it at $69,440. The members' meeting recap of November 19 records the manager confirming it was forgiven.</p>
+      </div>
+      <div class="finding">
+        <h3>Two loans appear by name for the first time</h3>
+        <p>American Express $12,549 and Ondeck Capital $11,655, alongside Shopify Capital $14,944.</p>
+      </div>
+      <div class="finding">
+        <h3>Little SBA interest is recorded</h3>
+        <p>The SBA balance is $347,499, against $351,300 at the end of 2025. Interest recorded for 2026 is $2,167.</p>
+      </div>
+      <div class="finding">
+        <h3>Nguyen note interest is now accrued</h3>
+        <p>Principal $88,767 and accrued interest $13,629, a total of $102,396.</p>
+      </div>
+      <div class="finding">
+        <h3>Inventory is $21,815</h3>
+        <p>QuickBooks showed $57,944 at the end of 2025. The September 30 draft showed $59,829, which the preparer had said was incorrect.</p>
+      </div>
+      <div class="finding">
+        <h3>Comatri's capital is now labelled correctly</h3>
+        <p>It appears as "Comatri, Inc. $50,010." The July 23 export showed it under an individual's name at $54,610.</p>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <h2>Sales in 2026</h2>
+    <p>Gross sales for January 1 to December 23 are $352,526, net sales $327,547 and gross profit $158,515. The table compares sales lines only, before shipping income, across the two parts of the year for which exports exist.</p>
+    <div class="scroll">
+      <table>
+        <thead>
+          <tr><th>Channel</th><th class="n">Jan 1 to Jul 23</th><th class="n">Jul 24 to Dec 23</th><th class="n">Per month, first period</th><th class="n">Per month, second period</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>Shopify store</td><td class="n">$44,977</td><td class="n">$67,339</td><td class="n">$6,711</td><td class="n">$13,396</td></tr>
+          <tr><td>Amazon</td><td class="n">$40,293</td><td class="n">$37,227</td><td class="n">$6,012</td><td class="n">$7,406</td></tr>
+          <tr><td>Faire</td><td class="n">$34,308</td><td class="n">$34,465</td><td class="n">$5,119</td><td class="n">$6,856</td></tr>
+          <tr><td>Other wholesale and distribution</td><td class="n">$71,445</td><td class="n">$13,088</td><td class="n">$10,660</td><td class="n">$2,604</td></tr>
+          <tr class="total"><td>Total</td><td class="n">$191,024</td><td class="n">$152,118</td><td class="n">$28,502</td><td class="n">$30,260</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="small" style="margin-top:8px">Second-period figures are the December 23 totals less the July 23 totals. Monthly figures divide by 6.70 and 5.03 months.</p>
+  </section>
+
+  <section>
+    <h2>Items the statements do not explain</h2>
+    <ul>
+      <li>How the $77,917 of officer compensation was computed, and who approved it.</li>
+      <li>What the $37,024 of distributions consist of, and on what member decision they were made.</li>
+      <li>A $7,500 settlement recorded to ANI International: what it relates to and when it was paid.</li>
+      <li>The 7,500 USDC advanced by Blake Benthall in April 2026 does not appear as a liability. The company's July and August 2026 debt tables listed it.</li>
+      <li>Whether the family loan is forgiven or owed.</li>
+      <li>When the American Express and Ondeck loans were taken, and on what terms.</li>
+      <li>The status of the SBA loan and its payments.</li>
+      <li>$6,241 of "unidentified payouts and transfers" and $1,984 of uncategorized spending.</li>
+    </ul>
+  </section>
+
+  <footer>
+    <p><strong>Sources.</strong> "BalanceSheet 2026 YTD" and "P&amp;L 2026 YTD" (Finaloop, generated December 23, 2026, accrual basis); balance sheets and income statements for 2023, 2024 and 2025 (QuickBooks, run December 23, 2026, accrual basis). Earlier figures are from the preparer's draft statements as of September 30, 2026 and the Finaloop ledger export of July 23, 2026.</p>
+    <p>AI-generated preliminary analysis. Not accounting, tax or legal advice.</p>
+  </footer>
+
+</main>
+</body>
+</html>
