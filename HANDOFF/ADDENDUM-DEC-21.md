@@ -74,3 +74,64 @@ No register or sign-up for prospective bidders on a particular borrower's collat
 - **Liquidation stage (Resolution Team Assistance Requirements):** borrower or guarantor requests; a response "within 7 business days" of a complete package.
 
 Sources: ecfr.gov (13 CFR 120.545); sba.gov loan-and-guaranty-centers pages; sba.gov/document pages for the Release of Collateral, Assumption of Loan, Form 2518 and Resolution Team requirement letters. Which center holds this loan, the loan number and whether the loan is in regular servicing or liquidation are not known.
+
+## December 23, 2026: Jer's reply and "Fin Pack.zip"
+
+**The email (4:06 PM, from jer@bravadospice.com to Hugh, copied to Mark Clark, Blake and Christy Nguyen):** "I have attached the files requested and will be in touch regarding a formal member meeting. I know we are in the middle of the holidays so I assume availability will be tricky for everyone. Please share next few available dates for the member meeting and we can find a date and time that works mutually." Signed "CEO & Founder | Bravado Spice Co." The same thread shows Blake's December 21 email and a follow-up from Blake at 11:32 AM on December 23 ("Jer - are you seeing our emails? We need some clarity well before EOY please.").
+
+**The attachment:** eight PDFs, filed in `Financials/2026-12-23 - Fin Pack from Jer/`.
+
+- Balance sheet and income statement for 2023, 2024 and 2025. QuickBooks reports, accrual basis, each stamped as run on "Wednesday, December 23, 2026" between 2:05 and 2:10 PM GMT-06:00. They tie to the QuickBooks figures already on file (for example Dec 31, 2025: Due from Jer $75,440.62; 33500 Due to Jeremiah −$88,082.47; Wages Due to Jeremiah $176,913.70; total liabilities $805,511.57; equity −$592,648.29; 2025 net loss $115,190.10).
+- Balance sheet "As of Dec 23, 2026" and income statement "Jan 1, 2026 – Dec 23, 2026," both "Generated Dec 23, 2026 · Finaloop," accrual basis.
+
+**Not in the pack (asked for by Hugh on December 21 or by Comatri):** a closure plan or date; any member vote or consent; bank statements; the SBA loan documents and correspondence; a reconciliation of the Nguyen note; who owns the recipes and trademark; a reconciliation of member and related-party balances; the ownership ledger; ledger or Gusto access for Comatri; any response on the 7,500 USDC advance.
+
+**Finaloop balance sheet, December 23, 2026**
+
+| Line | Amount |
+|---|---|
+| Cash and equivalents | $7,365.66 |
+| Receivables from platforms | $6,870.15 |
+| Inventory | $21,814.99 |
+| Due to/from owner, Jeremiah Tallerine | $222,860.09 |
+| Related party balance, James Nelson | $56,368.76 |
+| Unidentified payouts and transfers | $6,241.37 |
+| **Total assets** | **$321,521.02** |
+| Credit cards | $6,786.49 |
+| Accounts payable (operational $147,082.45; inventory vendors $39,059.60) | $186,142.05 |
+| Loans: Shopify Capital $14,944.05; American Express $12,548.90; Ondeck Capital $11,654.93 | $39,147.88 |
+| Hugh & Christy Nguyen: principal $88,767.00; accrued interest $13,628.78 | $102,395.78 |
+| Anthony Tallerine, related party loan payable | $79,440.20 |
+| Payroll payable | $254,830.44 |
+| Small Business Administration | $347,499.48 |
+| **Total liabilities** | **$1,018,164.55** |
+| Capital: Jeremiah Tallerine $204,089.17; Nguyens $100,000; Comatri, Inc. $50,010; Mark Clark $39,000 | $393,099.17 |
+| Distributions, Jeremiah Tallerine | −$37,024.27 |
+| Current year net profit | −$149,554.66 |
+| Retained earnings | −$903,163.77 |
+| **Equity** | **−$696,643.53** |
+
+**Finaloop income statement, January 1 to December 23, 2026 (selected lines)**
+
+- Gross sales $352,526: Shopify store $120,442; Amazon $78,635; wholesale $139,784 (Faire $68,773; KeHE $24,729; Hot Shots $20,922; Buc-ee's $10,148); other $11,419 (including KeHE distribution $9,984).
+- Net sales $327,547; cost of delivery $169,031; gross profit $158,515.
+- Payroll $111,235: officer compensation $77,917; salaries and wages via Gusto $28,647; employer taxes $3,859.
+- Contractors $61,555: Levi Hardeman $31,851; Miguel Vaquero $25,000; Robert Volpe $3,904; others $800.
+- Rent $28,210 (Western Crating $27,960); software $16,237; travel $8,170; bad debt $17,587.
+- Interest and financing $19,320: Nguyens $13,629; SBA $2,167; Shopify Capital $834; bank charges $2,624.
+- "Penalties & Settlements – Settlements – ANI International" $7,500.
+- Net loss $149,555.
+
+**Changes against earlier documents**
+
+- Payroll payable rose from $176,914 (Dec 31, 2025) to $254,830, an increase of $77,917, equal to the officer compensation line. Comatri's written objection of November 19 concerned any accrual of 2026 compensation.
+- The two balances remain separate (owner balance $222,860; payroll payable $254,830). On these figures payroll payable exceeds the owner balance by $31,970; on the September 30 draft the owner balance exceeded accrued wages by $31,037.
+- Distributions to the manager for 2026 are $37,024 (the July 23 export showed $21,752 in that account, including a $3,250 check payable to a third party).
+- The Anthony Tallerine loan is carried at $79,440.20 (it was $69,440.20 in QuickBooks; Hugh's November 19 recap records the manager confirming it was forgiven).
+- Comatri's capital now appears as "Comatri, Inc. $50,010" (the July export showed "Capital - Blake Benthall $54,610").
+- No liability to Blake Benthall for the 7,500 USDC advance appears. The company's July and August 2026 debt tables listed "Blake Benthall $7,500."
+- Inventory is $21,815 (QuickBooks Dec 31, 2025: $57,944; September 30 draft: $59,829, which the former CFO said was incorrect).
+- American Express and Ondeck Capital loans appear; neither was in the September 30 draft by name ("Other" notes payable $19,391).
+- SBA balance $347,499 against $351,300 at Dec 31, 2025; interest recorded for the year $2,167.
+
+**Not determined:** what the $7,500 settlement with ANI International is and when it was paid; how the $77,917 was computed; what the distributions consist of; when the two new loans were taken.
